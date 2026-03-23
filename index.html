@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Redirecionando...</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .box {
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      text-align: center;
+      max-width: 320px;
+    }
+    a {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 12px 18px;
+      background: #2AABEE;
+      color: white;
+      border-radius: 6px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="box">
+  <h3>Ir para o Telegram</h3>
+  <p>Se não abrir automaticamente, toque no botão abaixo.</p>
+  <a href="https://t.me/+pvIV6fhH0iZmZmNh">Abrir Telegram</a>
+</div>
+
+<script>
+  // redireciona direto para o link do grupo
+  window.location.href = "https://t.me/+pvIV6fhH0iZmZmNh";
+
+  // fallback (caso algo falhe)
+  setTimeout(function() {
+    window.location.href = "https://t.me/+pvIV6fhH0iZmZmNh";
+  }, 1500);
+</script>
+
+</body>
+</html>
